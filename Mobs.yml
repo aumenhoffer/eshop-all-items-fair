@@ -1,0 +1,99 @@
+{
+  "pages": {
+    "page1": {
+      "gui-rows": 3,
+      "items": {
+        "1": {
+          "material": "ARROW",
+          "buy": 0.57,
+          "sell": 0.57
+        },
+        "2": {
+          "material": "BLAZE_POWDER",
+          "buy": 0.66,
+          "sell": 0.66
+        },
+        "3": {
+          "material": "BLAZE_ROD",
+          "buy": 1.25,
+          "sell": 1.25
+        },
+        "4": {
+          "material": "BONE",
+          "buy": 1.5,
+          "sell": 1.5
+        },
+        "5": {
+          "material": "ENDER_PEARL",
+          "buy": 1.75,
+          "sell": 1.75
+        },
+        "6": {
+          "material": "FEATHER",
+          "buy": 1.5,
+          "sell": 1.5
+        },
+        "7": {
+          "material": "FERMENTED_SPIDER_EYE",
+          "buy": 2.4,
+          "sell": 2.4
+        },
+        "8": {
+          "material": "GHAST_TEAR",
+          "buy": 10,
+          "sell": 10
+        },
+        "9": {
+          "material": "GUNPOWDER",
+          "buy": 3.88,
+          "sell": 3.88
+        },
+        "10": {
+          "material": "MAGMA_CREAM",
+          "buy": 2.01,
+          "sell": 2.01
+        },
+        "11": {
+          "material": "NAUTILUS_SHELL",
+          "buy": 45,
+          "sell": 45
+        },
+        "12": {
+          "material": "PHANTOM_MEMBRANE",
+          "buy": 31.29,
+          "sell": 31.29
+        },
+        "13": {
+          "material": "RABBIT_FOOT",
+          "buy": 45,
+          "sell": 45
+        },
+        "14": {
+          "material": "RABBIT_HIDE",
+          "buy": 2,
+          "sell": 2
+        },
+        "15": {
+          "material": "ROTTEN_FLESH",
+          "buy": 1.25,
+          "sell": 1.25
+        },
+        "16": {
+          "material": "SLIME_BALL",
+          "buy": 1.25,
+          "sell": 1.25
+        },
+        "17": {
+          "material": "SPIDER_EYE",
+          "buy": 1.75,
+          "sell": 1.75
+        },
+        "18": {
+          "material": "STRING",
+          "buy": 1.75,
+          "sell": 1.75
+        }
+      }
+    }
+  }
+}

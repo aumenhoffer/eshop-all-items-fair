@@ -1,0 +1,174 @@
+{
+  "pages": {
+    "page1": {
+      "gui-rows": 5,
+      "items": {
+        "1": {
+          "material": "CAULDRON",
+          "buy": 7.24,
+          "sell": 7.24
+        },
+        "2": {
+          "material": "DAYLIGHT_DETECTOR",
+          "buy": 11.93,
+          "sell": 11.93
+        },
+        "3": {
+          "material": "DISPENSER",
+          "buy": 8.44,
+          "sell": 8.44
+        },
+        "4": {
+          "material": "DROPPER",
+          "buy": 2.17,
+          "sell": 2.17
+        },
+        "5": {
+          "material": "HOPPER",
+          "buy": 9.67,
+          "sell": 9.67
+        },
+        "6": {
+          "material": "IRON_DOOR",
+          "buy": 1.45,
+          "sell": 1.45
+        },
+        "7": {
+          "material": "JUKEBOX",
+          "buy": 16.1,
+          "sell": 16.1
+        },
+        "8": {
+          "material": "LEVER",
+          "buy": 0.34,
+          "sell": 0.34
+        },
+        "9": {
+          "material": "LIGHTNING_ROD",
+          "buy": 0.73,
+          "sell": 0.73
+        },
+        "10": {
+          "material": "NOTE_BLOCK",
+          "buy": 3.24,
+          "sell": 3.24
+        },
+        "11": {
+          "material": "OBSERVER",
+          "buy": 5.08,
+          "sell": 5.08
+        },
+        "12": {
+          "material": "REDSTONE_LAMP",
+          "buy": 11.4,
+          "sell": 11.4
+        },
+        "13": {
+          "material": "REDSTONE_TORCH",
+          "buy": 1.08,
+          "sell": 1.08
+        },
+        "14": {
+          "material": "RESPAWN_ANCHOR",
+          "buy": 121.59,
+          "sell": 121.59
+        },
+        "15": {
+          "material": "TARGET",
+          "buy": 16.08,
+          "sell": 16.08
+        },
+        "16": {
+          "material": "TRIPWIRE_HOOK",
+          "buy": 0.95,
+          "sell": 0.95
+        },
+        "17": {
+          "material": "COMPARATOR",
+          "buy": 6.11,
+          "sell": 6.11
+        },
+        "18": {
+          "material": "REPEATER",
+          "buy": 3.73,
+          "sell": 3.73
+        },
+        "19": {
+          "material": "CHERRY_BUTTON",
+          "buy": 0.21,
+          "sell": 0.21
+        },
+        "20": {
+          "material": "OAK_BUTTON",
+          "buy": 0.29,
+          "sell": 0.29
+        },
+        "21": {
+          "material": "STONE_BUTTON",
+          "buy": 0.19,
+          "sell": 0.19
+        },
+        "22": {
+          "material": "PISTON",
+          "buy": 3.95,
+          "sell": 3.95
+        },
+        "23": {
+          "material": "STICKY_PISTON",
+          "buy": 5.46,
+          "sell": 5.46
+        },
+        "24": {
+          "material": "CHERRY_PRESSURE_PLATE",
+          "buy": 0.42,
+          "sell": 0.42
+        },
+        "25": {
+          "material": "OAK_PRESSURE_PLATE",
+          "buy": 0.58,
+          "sell": 0.58
+        },
+        "26": {
+          "material": "STONE_PRESSURE_PLATE",
+          "buy": 0.38,
+          "sell": 0.38
+        },
+        "27": {
+          "material": "LIGHT_WEIGHTED_PRESSURE_PLATE",
+          "buy": 4.35,
+          "sell": 4.35
+        },
+        "28": {
+          "material": "HEAVY_WEIGHTED_PRESSURE_PLATE",
+          "buy": 2.9,
+          "sell": 2.9
+        },
+        "29": {
+          "material": "CALIBRATED_SCULK_SENSOR",
+          "buy": 4.19,
+          "sell": 4.19
+        },
+        "30": {
+          "material": "SCULK_SENSOR",
+          "buy": 31.25,
+          "sell": 31.25
+        },
+        "31": {
+          "material": "CHERRY_TRAPDOOR",
+          "buy": 0.63,
+          "sell": 0.63
+        },
+        "32": {
+          "material": "OAK_TRAPDOOR",
+          "buy": 0.87,
+          "sell": 0.87
+        },
+        "33": {
+          "material": "IRON_TRAPDOOR",
+          "buy": 5.79,
+          "sell": 5.79
+        }
+      }
+    }
+  }
+}

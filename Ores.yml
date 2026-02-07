@@ -1,0 +1,129 @@
+{
+  "pages": {
+    "page1": {
+      "gui-rows": 4,
+      "items": {
+        "1": {
+          "material": "AMETHYST_BLOCK",
+          "buy": 1.38,
+          "sell": 1.38
+        },
+        "2": {
+          "material": "AMETHYST_SHARD",
+          "buy": 0.33,
+          "sell": 0.33
+        },
+        "3": {
+          "material": "ANCIENT_DEBRIS",
+          "buy": 132.25,
+          "sell": 132.25
+        },
+        "4": {
+          "material": "COAL",
+          "buy": 1.32,
+          "sell": 1.32
+        },
+        "5": {
+          "material": "COAL_BLOCK",
+          "buy": 12.41,
+          "sell": 12.41
+        },
+        "6": {
+          "material": "COPPER_BLOCK",
+          "buy": 0.97,
+          "sell": 0.97
+        },
+        "7": {
+          "material": "COPPER_INGOT",
+          "buy": 0.23,
+          "sell": 0.23
+        },
+        "8": {
+          "material": "COPPER_ORE",
+          "buy": -1,
+          "sell": -1
+        },
+        "9": {
+          "material": "DIAMOND",
+          "buy": 13.13,
+          "sell": 13.13
+        },
+        "10": {
+          "material": "DIAMOND_BLOCK",
+          "buy": 124.04,
+          "sell": 124.04
+        },
+        "11": {
+          "material": "EMERALD",
+          "buy": 9.85,
+          "sell": 9.85
+        },
+        "12": {
+          "material": "EMERALD_BLOCK",
+          "buy": 93.03,
+          "sell": 93.03
+        },
+        "13": {
+          "material": "GOLD_BLOCK",
+          "buy": 19.54,
+          "sell": 19.54
+        },
+        "14": {
+          "material": "GOLD_INGOT",
+          "buy": 2.07,
+          "sell": 2.07
+        },
+        "15": {
+          "material": "IRON_BLOCK",
+          "buy": 13.03,
+          "sell": 13.03
+        },
+        "16": {
+          "material": "IRON_INGOT",
+          "buy": 1.38,
+          "sell": 1.38
+        },
+        "17": {
+          "material": "LAPIS_BLOCK",
+          "buy": 17.06,
+          "sell": 17.06
+        },
+        "18": {
+          "material": "LAPIS_LAZULI",
+          "buy": 1.81,
+          "sell": 1.81
+        },
+        "19": {
+          "material": "NETHERITE_BLOCK",
+          "buy": 5593.5,
+          "sell": 5593.5
+        },
+        "20": {
+          "material": "NETHERITE_INGOT",
+          "buy": 591.91,
+          "sell": 591.91
+        },
+        "21": {
+          "material": "QUARTZ",
+          "buy": 2.07,
+          "sell": 2.07
+        },
+        "22": {
+          "material": "QUARTZ_BLOCK",
+          "buy": 8.69,
+          "sell": 8.69
+        },
+        "23": {
+          "material": "REDSTONE",
+          "buy": 0.88,
+          "sell": 0.88
+        },
+        "24": {
+          "material": "REDSTONE_BLOCK",
+          "buy": 8.27,
+          "sell": 8.27
+        }
+      }
+    }
+  }
+}

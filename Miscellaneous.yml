@@ -1,0 +1,324 @@
+{
+  "pages": {
+    "page1": {
+      "gui-rows": 6,
+      "items": {
+        "1": {
+          "material": "ANVIL",
+          "buy": 46.82,
+          "sell": 46.82
+        },
+        "2": {
+          "material": "AXOLOTL_BUCKET",
+          "buy": 4.87,
+          "sell": 4.87
+        },
+        "3": {
+          "material": "BELL",
+          "buy": 250,
+          "sell": 250
+        },
+        "4": {
+          "material": "BRUSH",
+          "buy": 1.97,
+          "sell": 1.97
+        },
+        "5": {
+          "material": "CARROT_ON_A_STICK",
+          "buy": 1.77,
+          "sell": 1.77
+        },
+        "6": {
+          "material": "COBWEB",
+          "buy": 10,
+          "sell": 10
+        },
+        "7": {
+          "material": "COD_BUCKET",
+          "buy": 6.45,
+          "sell": 6.45
+        },
+        "8": {
+          "material": "ELYTRA",
+          "buy": -1,
+          "sell": -1
+        },
+        "9": {
+          "material": "ENDER_CHEST",
+          "buy": 68.28,
+          "sell": 68.28
+        },
+        "10": {
+          "material": "ENDER_EYE",
+          "buy": 2.53,
+          "sell": 2.53
+        },
+        "11": {
+          "material": "EXPERIENCE_BOTTLE",
+          "buy": -1,
+          "sell": -1
+        },
+        "12": {
+          "material": "GLOW_INK_SAC",
+          "buy": 1.38,
+          "sell": 1.38
+        },
+        "13": {
+          "material": "GLOWSTONE_DUST",
+          "buy": 1.75,
+          "sell": 1.75
+        },
+        "14": {
+          "material": "HONEYCOMB",
+          "buy": 0.79,
+          "sell": 0.79
+        },
+        "15": {
+          "material": "LAVA_BUCKET",
+          "buy": 4.6,
+          "sell": 4.6
+        },
+        "16": {
+          "material": "LEAD",
+          "buy": 4.34,
+          "sell": 4.34
+        },
+        "17": {
+          "material": "LILY_PAD",
+          "buy": 7,
+          "sell": 7
+        },
+        "18": {
+          "material": "LODESTONE",
+          "buy": 623.08,
+          "sell": 623.08
+        },
+        "19": {
+          "material": "MAP",
+          "buy": 7.27,
+          "sell": 7.27
+        },
+        "20": {
+          "material": "MOSS_BLOCK",
+          "buy": 0.25,
+          "sell": 0.25
+        },
+        "21": {
+          "material": "NAME_TAG",
+          "buy": 25,
+          "sell": 25
+        },
+        "22": {
+          "material": "NETHER_STAR",
+          "buy": 350,
+          "sell": 350
+        },
+        "23": {
+          "material": "POWDER_SNOW_BUCKET",
+          "buy": 8.5,
+          "sell": 8.5
+        },
+        "24": {
+          "material": "PUFFERFISH_BUCKET",
+          "buy": 6.45,
+          "sell": 6.45
+        },
+        "25": {
+          "material": "RED_BED",
+          "buy": 24.03,
+          "sell": 24.03
+        },
+        "26": {
+          "material": "SADDLE",
+          "buy": 15,
+          "sell": 15
+        },
+        "27": {
+          "material": "SALMON_BUCKET",
+          "buy": 6.45,
+          "sell": 6.45
+        },
+        "28": {
+          "material": "SCAFFOLDING",
+          "buy": 0.34,
+          "sell": 0.34
+        },
+        "29": {
+          "material": "SHULKER_SHELL",
+          "buy": 1.75,
+          "sell": 1.75
+        },
+        "30": {
+          "material": "SNIFFER_EGG",
+          "buy": 5.75,
+          "sell": 5.75
+        },
+        "31": {
+          "material": "SNOW",
+          "buy": 1.66,
+          "sell": 1.66
+        },
+        "32": {
+          "material": "SNOWBALL",
+          "buy": 0.75,
+          "sell": 0.75
+        },
+        "33": {
+          "material": "SPONGE",
+          "buy": 131.25,
+          "sell": 131.25
+        },
+        "34": {
+          "material": "SPYGLASS",
+          "buy": 0.83,
+          "sell": 0.83
+        },
+        "35": {
+          "material": "TADPOLE_BUCKET",
+          "buy": 4.87,
+          "sell": 4.87
+        },
+        "36": {
+          "material": "TOTEM_OF_UNDYING",
+          "buy": 25,
+          "sell": 25
+        },
+        "37": {
+          "material": "TRIDENT",
+          "buy": 45,
+          "sell": 45
+        },
+        "38": {
+          "material": "TROPICAL_FISH_BUCKET",
+          "buy": 6.45,
+          "sell": 6.45
+        },
+        "39": {
+          "material": "TURTLE_EGG",
+          "buy": 3.75,
+          "sell": 3.75
+        },
+        "40": {
+          "material": "WARPED_FUNGUS_ON_A_STICK",
+          "buy": 5.92,
+          "sell": 5.92
+        },
+        "41": {
+          "material": "WATER_BUCKET",
+          "buy": 4.59,
+          "sell": 4.59
+        },
+        "42": {
+          "material": "WRITABLE_BOOK",
+          "buy": 12.24,
+          "sell": 12.24
+        },
+        "43": {
+          "material": "CREEPER_BANNER_PATTERN",
+          "buy": 157.53,
+          "sell": 157.53
+        },
+        "44": {
+          "material": "FLOWER_BANNER_PATTERN",
+          "buy": 0.3,
+          "sell": 0.3
+        },
+        "45": {
+          "material": "GLOBE_BANNER_PATTERN",
+          "buy": 82.69,
+          "sell": 82.69
+        }
+      }
+    },
+    "page2": {
+      "gui-rows": 3,
+      "items": {
+        "46": {
+          "material": "MOJANG_BANNER_PATTERN",
+          "buy": 2625.03,
+          "sell": 2625.03
+        },
+        "47": {
+          "material": "PIGLIN_BANNER_PATTERN",
+          "buy": 2500,
+          "sell": 2500
+        },
+        "48": {
+          "material": "SKULL_BANNER_PATTERN",
+          "buy": 262.53,
+          "sell": 262.53
+        },
+        "49": {
+          "material": "CLOCK",
+          "buy": 9.61,
+          "sell": 9.61
+        },
+        "50": {
+          "material": "COMPASS",
+          "buy": 6.71,
+          "sell": 6.71
+        },
+        "51": {
+          "material": "RECOVERY_COMPASS",
+          "buy": 217.05,
+          "sell": 217.05
+        },
+        "52": {
+          "material": "BIG_DRIPLEAF",
+          "buy": 2.5,
+          "sell": 2.5
+        },
+        "53": {
+          "material": "SMALL_DRIPLEAF",
+          "buy": 2.5,
+          "sell": 2.5
+        },
+        "54": {
+          "material": "BEACON",
+          "buy": 400.38,
+          "sell": 400.38
+        },
+        "55": {
+          "material": "END_ROD",
+          "buy": 0.54,
+          "sell": 0.54
+        },
+        "56": {
+          "material": "LANTERN",
+          "buy": 1.63,
+          "sell": 1.63
+        },
+        "57": {
+          "material": "SOUL_LANTERN",
+          "buy": 2.32,
+          "sell": 2.32
+        },
+        "58": {
+          "material": "CAMPFIRE",
+          "buy": 4.2,
+          "sell": 4.2
+        },
+        "59": {
+          "material": "SOUL_CAMPFIRE",
+          "buy": 5.45,
+          "sell": 5.45
+        },
+        "60": {
+          "material": "SCULK",
+          "buy": 3,
+          "sell": 3
+        },
+        "61": {
+          "material": "SCULK_CATALYST",
+          "buy": 1250,
+          "sell": 1250
+        },
+        "62": {
+          "material": "SCULK_SHRIEKER",
+          "buy": 5000,
+          "sell": 5000
+        }
+      }
+    }
+  }
+}
